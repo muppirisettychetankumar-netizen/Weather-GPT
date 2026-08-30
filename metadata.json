@@ -1,0 +1,10 @@
+{
+  "name": "Remix WeatherGPT - Conversational AI for Weather Forecasting, Alerts \u0026 Climate Information",
+  "description": "Conversational AI assistant powered by Gemini for real-time global weather forecasting, severe meteorological alerts, interactive radar maps, climate trends, and personalized lifestyle recommendations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
